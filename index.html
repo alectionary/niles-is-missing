@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#16325c">
+  <title>Niles is Missing — Frasier: Niles in Peril</title>
+  <meta name="description" content="A 1995-style Game Boy cartridge. Find Niles, fight wine thieves, and pay the ransom in bottles.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%2316325c' width='16' height='16'/%3E%3Ctext x='2' y='13' font-size='12' font-family='Georgia' fill='%23e2c36a'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body data-palette="dmg">
+  <div class="handbar">
+    <button type="button" id="pal-cycle" aria-label="Cycle palette">DMG</button>
+    <span class="hand-title">Niles is Missing</span>
+    <button type="button" id="mute-mobile" data-mute aria-pressed="false">Sound</button>
+    <button type="button" id="info-open" aria-expanded="false" aria-controls="copy">Info</button>
+  </div>
+  <div class="grid" aria-hidden="true"></div>
+  <header class="mast">
+    <p class="kicker">Only on Game Boy</p>
+    <h1>Niles is Missing!</h1>
+    <p class="lockup"><span class="gold">Frasier</span> <span class="sub">Niles in Peril</span></p>
+  </header>
+
+  <main class="layout">
+    <section class="copy" id="copy">
+      <button type="button" class="sheet-close" id="info-close">Close</button>
+      <div class="callout">
+        <canvas id="cameo" width="64" height="64" aria-hidden="true"></canvas>
+        <p class="q">??</p>
+      </div>
+      <h2>Oh no!</h2>
+      <p>Niles has been kidnapped by wine thieves. Battle through eight Seattle levels, collect wine bottles, and come up with the ransom before Frasier says something he'll analyze for weeks.</p>
+      <p class="modes"><strong>Find Niles!</strong> Search the apartment, Café Nervosa, KACL, Pike Place, and points north. <strong>Fight thieves!</strong> Punch, kick, jump-kick, and deliver a Bon Mot.</p>
+      <div class="pals" role="group" aria-label="Screen palette">
+        <button type="button" data-pal="dmg" class="on" aria-pressed="true">DMG Classic</button>
+        <button type="button" data-pal="frasurbane" aria-pressed="false">Frasurbane GBC</button>
+        <button type="button" data-pal="pocket" aria-pressed="false">Game Boy Pocket</button>
+      </div>
+      <button type="button" id="mute" data-mute aria-pressed="false">Sound on</button>
+      <dl class="controls">
+        <div><dt>Move</dt><dd>Arrows or WASD, or the D-pad</dd></div>
+        <div><dt>A / Z / J</dt><dd>Talk, confirm, punch</dd></div>
+        <div><dt>B / X / K</dt><dd>Kick, back</dd></div>
+        <div><dt>Z+X</dt><dd>Jump-kick</dd></div>
+        <div><dt>Down+X</dt><dd>Bon Mot wit-wave</dd></div>
+        <div><dt>Down+Z</dt><dd>Send Eddie, if he came</dd></div>
+        <div><dt>Enter</dt><dd>Start / pause</dd></div>
+        <div><dt>Shift</dt><dd>Select, cycle palette</dd></div>
+        <div><dt>M</dt><dd>Mute</dd></div>
+      </dl>
+    </section>
+
+    <section class="stage" aria-label="Game Boy">
+      <div class="cart" aria-hidden="true">
+        <div class="cart-label">
+          <span>Frasier</span>
+          <strong>Niles in Peril</strong>
+          <em>Crane &amp; Crane</em>
+        </div>
+      </div>
+      <div class="boy" id="boy">
+        <div class="power" aria-hidden="true"><i></i><span>POWER</span></div>
+        <div class="bezel">
+          <div class="well"><canvas id="lcd" width="160" height="144">Niles is Missing</canvas></div>
+          <p class="matrix">Dot matrix with stereo sound</p>
+        </div>
+        <div class="controls-row">
+          <div class="dpad" data-dpad aria-label="D-pad">
+            <button type="button" tabindex="-1" data-btn="up" aria-label="Up"></button>
+            <button type="button" tabindex="-1" data-btn="left" aria-label="Left"></button>
+            <button type="button" tabindex="-1" data-btn="right" aria-label="Right"></button>
+            <button type="button" tabindex="-1" data-btn="down" aria-label="Down"></button>
+            <span class="nub"></span>
+          </div>
+          <div class="ss">
+            <button type="button" tabindex="-1" data-btn="select" aria-label="Select">Select</button>
+            <button type="button" tabindex="-1" data-btn="start" aria-label="Start">Start</button>
+          </div>
+          <div class="ab">
+            <button type="button" tabindex="-1" data-btn="b" class="b" aria-label="B, kick">B</button>
+            <button type="button" tabindex="-1" data-btn="a" class="a" aria-label="A, punch or confirm">A</button>
+          </div>
+        </div>
+        <div class="speaker" aria-hidden="true"></div>
+        <p class="brand">Game Boy</p>
+        <span class="led" aria-hidden="true"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="skyline-wrap">
+    <svg class="skyline" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="rgba(244,241,232,0.16)" d="M0 160 L0 110 L40 110 L40 70 L70 70 L70 90 L100 90 L100 40 L108 20 L116 40 L116 90 L150 90 L150 60 L190 60 L190 100 L230 100 L230 50 L250 50 L250 30 L270 30 L270 80 L320 80 L320 45 L360 45 L360 95 L400 95 L400 55 L430 55 L430 20 L438 8 L446 20 L446 70 L490 70 L490 100 L540 100 L540 60 L600 60 L600 85 L660 85 L660 40 L700 40 L700 90 L760 90 L760 55 L800 55 L800 25 L840 25 L840 70 L900 70 L900 100 L960 100 L960 50 L1000 50 L1000 80 L1060 80 L1060 60 L1120 60 L1120 95 L1200 95 L1200 160 Z"/>
+    </svg>
+    <p class="footer-lock"><span>Frasier</span> Niles in Peril</p>
+  </footer>
+
+  <p id="status" class="sr-only"></p>
+  <p id="say" class="sr-only" aria-live="polite"></p>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
